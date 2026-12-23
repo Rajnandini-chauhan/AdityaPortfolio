@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aditya Chauhan | Motion designer</title>
+<meta name="description" content="Motion designer and video editor. Animated explainers, product films and talking-head edits. Open to full-time roles, remote or in Bengaluru, Delhi and Pune.">
+<meta name="theme-color" content="#ffdc2e">
+<meta property="og:title" content="Aditya Chauhan, motion designer">
+<meta property="og:description" content="Animated explainers, product films and talking-head edits.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adityachauhan-motion.vercel.app/">
+<meta property="og:image" content="https://adityachauhan-motion.vercel.app/posters/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffdc2e'/%3E%3Cpath d='M9 5h14v9l-6 6v8h-2v-8l-6-6z' fill='%23ec2f2a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.linkedin.com/in/adityachauhan-7839b7322" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+  <div class="stage">
+    <div class="viewer">
+      <video id="reel" src="videos/reel.mp4" poster="posters/reel.jpg" muted loop playsinline preload="auto" aria-label="Showreel"></video>
+      <div class="now">
+        <button id="toggle" type="button" aria-label="Pause showreel"></button>
+        <button id="open" type="button">How Bumble started</button>
+      </div>
+    </div>
+    <div class="intro">
+      <p class="lead">Motion designer and video editor. I turn hard ideas into simple animated videos.</p>
+      <p class="sub">Open to full-time roles, remote or in Bengaluru, Delhi and Pune.</p>
+      <div class="acts">
+        <a class="btn fill" href="mailto:adityapratap1322@gmail.com?subject=Motion%20design%20role">Email me</a>
+      </div>
+    </div>
+  </div>
+  <div class="deck" id="deck">
+    <h1 id="name" aria-label="Aditya Chauhan">Aditya Chauhan</h1>
+    <div class="time" id="time" aria-hidden="true"></div>
+    <div class="head" id="head" aria-hidden="true"></div>
+    <input id="scrub" type="range" min="0" max="17.4" step="0.04" value="0" aria-label="Move through the showreel">
+  </div>
+</header>
+
+<main id="work">
+  <section class="band">
+    <h2>Work</h2>
+    <div class="list" id="long"></div>
+    <div class="strip">
+      <div class="list" id="short"></div>
+      <button class="arrow" id="back" type="button" aria-label="Previous videos"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="arrow" id="fwd" type="button" aria-label="More videos"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="list" id="product"></div>
+  </section>
+
+  <section class="band about" id="about">
+    <div>
+      <h2 class="vh">About</h2>
+      <p class="lead">I animate and edit videos that explain things: how a signal travels, why a watch became famous, how a company began.</p>
+      <p class="more">I have edited video since March 2024. I can also help before the edit starts, with basic lighting and camera setup for talking-head shoots, so the footage arrives ready to work with.</p>
+    </div>
+    <dl>
+      <div><dt>2026</dt><dd>Video editor at Aevy, Bengaluru<span>June to December</span></dd></div>
+      <div><dt>2024 to 2026</dt><dd>Video editor for content creators, Bhopal<span>March 2024 to January 2026</span></dd></div>
+      <div><dt>Tools</dt><dd>After Effects, Premiere Pro, Illustrator, Photoshop</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Need someone who can animate it?</h2>
+  <div class="mail">
+    <a href="mailto:adityapratap1322@gmail.com">adityapratap1322@gmail.com</a>
+    <button class="btn" id="copy" type="button">Copy email</button>
+  </div>
+  <ul>
+    <li>Aditya Chauhan, Bhopal, India</li>
+    <li><a href="https://www.linkedin.com/in/adityachauhan-7839b7322" target="_blank" rel="noopener">LinkedIn</a></li>
+  </ul>
+</footer>
+
+<dialog id="player" aria-labelledby="ptitle">
+  <div class="box">
+    <div class="screen" id="screen"></div>
+    <div class="side">
+      <button class="btn" id="close" type="button">Close</button>
+      <h2 id="ptitle"></h2>
+      <p class="role" id="prole"></p>
+      <p id="ptext"></p>
+      <small id="pcredit"></small>
+      <div class="ctl">
+        <button class="btn" id="prev" type="button">Previous</button>
+        <button class="btn" id="next" type="button">Next</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="works.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
